@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Bharath Map — Privacy Policy</title>
+<meta name="description" content="Privacy policy for Bharath Map, a navigation app for Indian drivers. Your live location is never uploaded.">
+<style>
+  :root{
+    --paper:#F7F4EE; --card:#FFFFFF; --ink:#0F3556; --ink-dim:#4A6786;
+    --saffron:#A64A00; --teal:#0B6B80; --line:#E2DBCB; --rose:#C02040;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --paper:#06080F; --card:#10131D; --ink:#E2E9F5; --ink-dim:#AEC0DD;
+           --saffron:#FFB454; --teal:#2BD9CB; --line:#232D42; --rose:#FF4D6D; }
+  }
+  *{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; }
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.65; font-size:17px;
+  }
+  .wrap{ max-width:760px; margin:0 auto; padding:32px 20px 80px; }
+  header{ border-bottom:2px solid var(--line); padding-bottom:20px; margin-bottom:8px; }
+  .brand{ display:flex; align-items:center; gap:12px; }
+  .logo{ width:40px; height:40px; border-radius:11px;
+    background:linear-gradient(135deg,#FF8A2B,#C45800); flex:0 0 auto;
+    display:flex; align-items:center; justify-content:center; color:#fff; font-weight:700; font-size:20px; }
+  h1{ font-size:1.7rem; margin:0; letter-spacing:-.01em; }
+  .updated{ color:var(--ink-dim); font-size:.9rem; margin-top:6px; }
+  h2{ font-size:1.22rem; margin:38px 0 10px; padding-top:8px; color:var(--ink); letter-spacing:-.01em; }
+  p{ margin:12px 0; }
+  a{ color:var(--saffron); text-decoration:none; border-bottom:1px solid transparent; }
+  a:hover{ border-bottom-color:currentColor; }
+  strong{ color:var(--ink); }
+  ul{ margin:12px 0; padding-left:22px; }
+  li{ margin:7px 0; }
+  hr{ border:0; border-top:1px solid var(--line); margin:34px 0; }
+  .lead{ background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 20px;
+    font-size:1.03rem; }
+  .lead strong{ color:var(--teal); }
+  .table-wrap{ overflow-x:auto; -webkit-overflow-scrolling:touch; margin:14px 0; }
+  table{ width:100%; border-collapse:collapse; min-width:520px; font-size:.94rem; }
+  th,td{ text-align:left; vertical-align:top; padding:11px 12px; border-bottom:1px solid var(--line); }
+  th{ color:var(--ink-dim); font-weight:600; background:var(--card); }
+  td:first-child{ white-space:nowrap; }
+  code{ background:var(--card); border:1px solid var(--line); border-radius:6px; padding:1px 6px; font-size:.9em; }
+  footer{ margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--ink-dim); font-size:.86rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="logo">B</div>
+      <h1>Bharath Map — Privacy Policy</h1>
+    </div>
+    <div class="updated">Last updated: 15 June 2026</div>
+  </header>
+
+  <p class="lead">Bharath Map is a navigation app that uses your device's GPS <strong>on-device</strong> for
+  turn-by-turn guidance and speed-camera alerts. <strong>Your live location is never uploaded to our servers.</strong></p>
+
+  <h2>1. What we collect and when</h2>
+  <p>The only personal data we collect is described below, and it is collected only in specific circumstances.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Data</th><th>When collected</th><th>Where stored</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Camera report location</strong></td><td>Only when you tap "Report camera" and submit — precise GPS coordinates of the speed camera you are reporting.</td><td>Google Firebase Firestore (private)</td></tr>
+      <tr><td><strong>Anonymized camera record</strong></td><td>Derived automatically from your report — an approximate, rounded location (snapped to a grid cell) plus camera type and speed limit only. <strong>No identity, no precise coordinates, no timestamp.</strong> Published to a public read-only collection so other drivers receive the alert.</td><td>Google Firebase Firestore (public read)</td></tr>
+      <tr><td><strong>Account identifier</strong></td><td>When you sign in with Google, your Google account ID is used to attribute and de-duplicate your reports. Before sign-in, an anonymous Firebase ID is assigned automatically.</td><td>Firebase Authentication</td></tr>
+      <tr><td><strong>Crash diagnostics</strong></td><td>Only if the app crashes — a stack trace, device model, and OS version, to help us fix bugs.</td><td>Firebase Crashlytics</td></tr>
+      <tr><td><strong>Device integrity token</strong></td><td>On every API call, Firebase App Check attests the request comes from a genuine app install (anti-abuse). No personal data is included.</td><td>Google (transient, not stored by us)</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>2. What we do NOT collect</h2>
+  <ul>
+    <li><strong>No continuous location tracking</strong> — your live GPS position is used on-device only for navigation and speed-camera proximity alerts. It is never transmitted to our servers or any third party.</li>
+    <li><strong>No advertising</strong> — the app contains no ad SDKs and we do not share data with advertising networks.</li>
+    <li><strong>We do not sell data</strong> — we do not sell, rent, or trade any personal data to any third party.</li>
+  </ul>
+
+  <h2>3. Who processes your data (sub-processors)</h2>
+  <p>All cloud data is processed by <strong>Google / Firebase</strong>, acting as a data sub-processor. Firebase services used: Firebase Authentication, Firestore, Crashlytics, and App Check. For Google's own privacy practices, see <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+
+  <h2>4. Where data is stored / cross-border transfers</h2>
+  <p>Data is stored in Google Cloud's <code>asia-south1 (Mumbai, India)</code> region.</p>
+
+  <h2>5. Your choices and consent withdrawal</h2>
+  <ul>
+    <li>You can <strong>withdraw consent</strong> at any time from the app's <strong>Settings → Data sharing → Withdraw</strong>. This immediately blocks any future report uploads.</li>
+    <li>Withdrawing consent does not delete reports you have already submitted. To request deletion of your submitted camera reports, email us at the address below.</li>
+    <li>If you signed in with Google, you can also revoke app access from your <a href="https://myaccount.google.com/permissions">Google Account security settings</a>.</li>
+  </ul>
+
+  <h2>6. Data retention</h2>
+  <ul>
+    <li><strong>Submitted camera reports</strong> are retained indefinitely to keep the crowdsourced safety database accurate for other drivers.</li>
+    <li><strong>Crash logs</strong> (Crashlytics) follow Firebase's default retention period (~90 days).</li>
+    <li><strong>Anonymous Firebase IDs</strong> are retained until you sign in with Google, at which point the anonymous ID is merged with your Google account.</li>
+  </ul>
+
+  <h2>7. Public camera layer</h2>
+  <p>When you submit a camera report, Bharath Map automatically creates an <strong>anonymized version</strong> of that report and publishes it to a shared public layer so that all other app users receive the same speed-camera alert:</p>
+  <ul>
+    <li>The public record contains only an <strong>approximate location</strong> (your precise GPS is rounded/snapped to a fixed grid cell — typically within ~50–100 metres of the true location), the <strong>camera type</strong>, and the <strong>speed limit</strong> you entered.</li>
+    <li><strong>Your account ID, your precise GPS coordinates, and the submission timestamp are never included</strong> in the public record and are never visible to other users.</li>
+    <li>The private record (with your UID and exact coordinates) is stored in a separate, locked Firestore collection that only the developer can access — used solely for de-duplication and fraud prevention.</li>
+  </ul>
+  <p>This public sharing is a processing purpose introduced in June 2026. If you consented under an earlier version of this notice you will be re-prompted inside the app.</p>
+
+  <h2>8. Deleting your data</h2>
+  <p>Bharath Map runs on a free backend tier with no automated server-side deletion jobs. To request erasure of your submitted reports and/or your account record:</p>
+  <ul>
+    <li><strong>Withdraw in-app consent</strong> (Settings → Data sharing → Withdraw) — this immediately stops any further reports from being sent.</li>
+    <li><strong>Email us</strong> at <a href="mailto:bharathmap.support@protonmail.com?subject=Data%20deletion%20request">bharathmap.support@protonmail.com</a> with the subject "Data deletion request". The developer will manually delete your private report records and Firebase account from the console, usually within 7 days.</li>
+  </ul>
+  <p>Note: anonymized public camera records derived from your report (approximate location + type only — no identity) may be retained to preserve the accuracy of the shared safety database, as they contain no personal data.</p>
+
+  <h2>9. Contact</h2>
+  <p>To exercise your rights (access, correction, deletion) or ask questions about this policy, email <a href="mailto:bharathmap.support@protonmail.com">bharathmap.support@protonmail.com</a>.</p>
+
+  <h2>10. Changes to this policy</h2>
+  <p>We will update the in-app consent notice date when this policy materially changes. You will be re-prompted to consent to the updated terms inside the app.</p>
+
+  <footer>
+    Bharath Map · Privacy Policy · Last updated 15 June 2026 · This page is the official privacy notice referenced from within the Bharath Map Android app.
+  </footer>
+</div>
+</body>
+</html>
